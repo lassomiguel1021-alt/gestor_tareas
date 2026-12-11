@@ -17,7 +17,7 @@ Cada tarea tiene: id único, descripción, prioridad (baja/media/alta) y fecha d
 
 ## Cómo ejecutar
 ```bash
-git clone <URL-DEL-REPOSITORIO>
+git clone [<URL-DEL-REPOSITORIO>](https://github.com/lassomiguel1021-alt/gestor_tareas.git)
 cd gestor_tareas
 python gui.py          # en algunos sistemas: python3 gui.py
 ```
